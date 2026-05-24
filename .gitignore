@@ -1,0 +1,31 @@
+# 权重与缓存（请本地按 README 下载）
+weights/
+*.pth
+*.pt
+*.safetensors
+*.bin
+
+# 实验输出
+runs/
+wandb/
+tmp/
+RoboRefer/outputs/
+RoboRefer/Evaluation/outputs/
+
+# 密钥与本地配置
+.env
+repro/config.env
+**/config.env
+
+# Python / 系统
+__pycache__/
+*.py[cod]
+*.log
+.cache/
+.pytest_cache/
+.DS_Store
+
+# 临时检查文件
+repro/weight_check*.txt
+repro/weight_existence_report.txt
+repro/weight_refs.txt
